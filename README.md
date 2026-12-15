@@ -15,7 +15,7 @@ A aplicação reúne funcionalidades de organização e controle, permitindo adm
 </p>
 
 <p align="center">
-  <a href="https://e-agenda-ejh0dce8dqgxc9as.westeurope-01.azurewebsites.net/">
+  <a href="https://e-agenda-gmbfawbqaghrbkaa.chilecentral-01.azurewebsites.net/">
     <img src="https://img.shields.io/badge/🌐_ACESSAR_APLICAÇÃO_PUBLICADA-4169A1?style=for-the-badge" alt="Acessar aplicação publicada">
   </a>
 </p>
